@@ -30,3 +30,13 @@
 [SYSTEM LOG]: Initializing profile for Gilberto Jiménez...
 [STATUS]: Systems Engineering Graduate | Academic & Technical Focus
 [LOCATION]: Nueva Esparta, Venezuela 🇻🇪
+
+{
+  "status": "Active",
+  "primary_goals": [
+    "Profundizar en modelos de Machine Learning y tratamiento de Data Pipelines",
+    "Desarrollar soluciones Web escalables combinando React + Tailwind + APIs en Python",
+    "Investigación e innovación en metodologías educativas tecnológicas"
+  ],
+  "learning_roadmap": ["Advanced Data Engineering", "Cloud Fundamentals", "System Architecture"]
+}
