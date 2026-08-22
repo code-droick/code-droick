@@ -48,12 +48,12 @@
     <tr>
       <td width="50%" align="center" valign="middle">
         <a href="https://github.com/code-droick">
-          <img width="100%" src="https://github-readme-stats.vercel.app/api?username=code-droick&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=00F0FF&text_color=c9d1d9&icon_color=040FD9&border_color=040FD9&hide_border=false" />
+          <img width="100%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=code-droick&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=00F0FF&text_color=c9d1d9&icon_color=040FD9&border_color=040FD9&hide_border=false" />
         </a>
       </td>
       <td width="50%" align="center" valign="middle">
         <a href="https://github.com/code-droick">
-          <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-droick&layout=compact&langs_count=8&theme=tokyonight&bg_color=0d1117&title_color=00F0FF&text_color=c9d1d9&icon_color=040FD9&border_color=040FD9&hide_border=false&hide_progress=false" />
+          <img width="100%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=code-droick&layout=compact&langs_count=8&theme=tokyonight&bg_color=0d1117&title_color=00F0FF&text_color=c9d1d9&icon_color=040FD9&border_color=040FD9&hide_border=false" />
         </a>
       </td>
     </tr>
